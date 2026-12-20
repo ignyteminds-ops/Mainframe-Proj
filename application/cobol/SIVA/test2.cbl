@@ -14,7 +14,7 @@
            DISPLAY "ENTER EMP Number: ".
            ACCEPT WS-EMP-NO.
 
-           DISPLAY "ENTER Employee Salary: ".
+           DISPLAY "Enter Employee Salary: ".
            ACCEPT WS-SALARY.
 
            COMPUTE WS-BONUS = WS-SALARY * 0.10.
