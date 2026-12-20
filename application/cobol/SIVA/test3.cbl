@@ -9,7 +9,7 @@
 
        PROCEDURE DIVISION.
 
-           DISPLAY "ENTER STUDENT MARKS: "
+           DISPLAY "ENTER STUDENT MARKS (Num): "
            ACCEPT WS-MARKS
 
            IF WS-MARKS > 100
