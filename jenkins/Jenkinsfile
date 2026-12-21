@@ -23,6 +23,41 @@ pipeline {
             }
         }
 
+stage('Check Jenkins Environment') {
+    steps {
+        bat '''
+            echo =================================
+            echo WINDOWS EXECUTION ACCOUNT
+            echo =================================
+            whoami
+
+            echo.
+            echo USER PROFILE
+            echo %USERPROFILE%
+
+            echo.
+            echo JAVA VERSION
+            java -version
+
+            echo.
+            echo NODE VERSION
+            node --version
+
+            echo.
+            echo NPM VERSION
+            npm --version
+
+            echo.
+            echo ZOWE LOCATION
+            where zowe
+
+            echo.
+            echo ZOWE VERSION
+            zowe --version
+        '''
+    }
+}
+
         stage('verify zowe version') {
             steps {
                   bat 'node --version'
