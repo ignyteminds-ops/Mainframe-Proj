@@ -136,7 +136,7 @@ stage('Check Jenkins Environment') {
                              echo "PDS Member: ${memberName}"
 
                               bat """
-                            zowe zos-files upload file-to-data-set "${file}" "IDZGS7.TEST.SRCLIB(${memberName})" ^
+                            zowe zos-files upload file-to-data-set "${file}" "IDZGS3.SRINI.SOURCE(${memberName})" ^
                             --host 204.13.233.194 ^
                             --port 10443 ^
                             --user %ZOS_USER% ^
@@ -179,7 +179,7 @@ stage('Check Jenkins Environment') {
                                 echo "=================================="
 
                                 bat """
-                                    zowe zos-jobs submit data-set "IDZGS7.SRINI.JCL(CBLCMPLK)" ^
+                                    zowe zos-jobs submit data-set "IDZGS3.SRINI.JCL(CBLCMPLK)" ^
                                     --jcl-symbols "MEMBER=${memberName}" ^
                                     --host 204.13.233.194 ^
                                     --port 10443 ^
