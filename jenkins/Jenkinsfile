@@ -144,7 +144,7 @@ pipeline {
                                 echo "=================================="
 
                                 bat """
-                                    zowe zos-jobs submit data-set "IDZGS7.TEST.JCLLIB(CBLCMPLK)" ^
+                                    zowe zos-jobs submit data-set "IDZGS7.SRINI.JCL(CBLCMPLK)" ^
                                     --jcl-symbols "MEMBER=${memberName}" ^
                                     --host 204.13.233.194 ^
                                     --port 10443 ^
