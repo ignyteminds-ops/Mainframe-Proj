@@ -11,10 +11,10 @@
 
        PROCEDURE DIVISION.
 
-           DISPLAY "ENTER EMP Number: ".
+           DISPLAY "ENTER emp Number: ".
            ACCEPT WS-EMP-NO.
 
-           DISPLAY "Enter Employee Salary: ".
+           DISPLAY "Enter Emp Salary: ".
            ACCEPT WS-SALARY.
 
            COMPUTE WS-BONUS = WS-SALARY * 0.10.
