@@ -11,7 +11,7 @@
 
        PROCEDURE DIVISION.
 
-           DISPLAY "ENTER emp Number: ".
+           DISPLAY "Enter emp Number: ".
            ACCEPT WS-EMP-NO.
 
            DISPLAY "Enter Emp Salary: ".
