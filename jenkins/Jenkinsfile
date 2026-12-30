@@ -13,7 +13,7 @@ pipeline {
 
         SOURCE_PDS = 'IDZGS3.SRINI.SOURCE'
         COMPILE_JCL = 'IDZGS3.SRINI.JCL(CBLCMPLK)'
-        RUN_JCL = 'IDZGS3.SRINI.JCL(RUNJCL)'
+        RUN_JCL = 'IDZGS3.SRINI.JCL(RUNJCL1)'
 
         // Maximum permitted return codes
         MAX_COMPILE_RC = '4'

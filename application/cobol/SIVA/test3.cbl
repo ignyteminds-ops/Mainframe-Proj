@@ -9,8 +9,9 @@
 
        PROCEDURE DIVISION.
 
-           DISPLAY "ENTER STUD MARKS (Num): "
-           ACCEPT WS-MARKS
+           DISPLAY "ENTER STUDENT  MARKS (Num): "
+            ACCEPT WS-MARKS
+           
 
            IF WS-MARKS > 100
                DISPLAY "INVALID MARKS"
