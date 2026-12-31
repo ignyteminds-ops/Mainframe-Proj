@@ -1,5 +1,5 @@
        IDENTIFICATION DIVISION.
-       PROGRAM-ID. STUDGRD.
+       PROGRAM-ID. TEST3.
 
        DATA DIVISION.
        WORKING-STORAGE SECTION.
@@ -9,9 +9,9 @@
 
        PROCEDURE DIVISION.
 
-           DISPLAY "ENTER STUDENT MARKS (Num): "
+            
             ACCEPT WS-MARKS
-           
+            DISPLAY "ENTER STUD MARKS (Num): " WS-MARKS.
 
            IF WS-MARKS > 100
                DISPLAY "Incorrect MARKS"
