@@ -11,6 +11,7 @@
 
             
             ACCEPT WS-MARKS
+            DISPLAY "CHANGES DONE THRU VSCODE"
             DISPLAY "ENTER STUD MARKS (Num): " WS-MARKS.
 
            IF WS-MARKS > 100
