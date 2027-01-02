@@ -24,15 +24,33 @@
             },
             "secure": []
         },
+        "rse": {
+            "type": "rse",
+            "properties": {
+                "port": 6800,
+                "basePath": "rseapi",
+                "protocol": "https"
+            },
+            "secure": []
+        },
+        "project_base": {
+            "type": "base",
+            "properties": {
+                "host": "",
+                "rejectUnauthorized": true
+            },
+            "secure": [
+                "user",
+                "password"
+            ]
+        },
         "cics": {
             "type": "cics",
             "properties": {
-                // replace the host, port, and protocol with your CMCI connection details
                 "host": "204.13.233.194",
                 "port": 1490,
                 "protocol": "http",
-                // reject self-signed server certificates if using https?
-                "rejectUnauthorized": false,
+                "rejectUnauthorized": false
             },
             "secure": []
         },
@@ -52,8 +70,9 @@
         "zosmf": "zosmf",
         "tso": "tso",
         "ssh": "ssh",
-        "cics": "cics",
-        "base": "global_base"
+        "rse": "rse",
+        "base": "global_base",
+        "cics": "cics"
     },
     "autoStore": true
 }
