@@ -1,5 +1,5 @@
        IDENTIFICATION DIVISION.
        PROGRAM-ID. TEST1.
        PROCEDURE DIVISION.
-           DISPLAY 'Devops demo on jenkins FROM SEENU devvops'
+           DISPLAY 'Devops demo on jenkins'
            STOP RUN.
